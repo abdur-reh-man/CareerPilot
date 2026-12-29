@@ -51,7 +51,9 @@ The first run downloads the embedding model (about 130 MB) and builds the knowle
 To add knowledge, drop `.txt`, `.md`, `.pdf`, `.docx` or `.html` files into `knowledge/` and click **Rebuild knowledge base** (How it works tab → Admin).
 
 ## Live app
-https://simonbb.com/app/CareerPilotAhmed/  (model: OpenAI gpt-4.1-mini; embeddings: BAAI/bge-large-en-v1.5)
+https://careerpilot-abdur.streamlit.app/  (model: OpenAI gpt-4.1-mini; embeddings: OpenAI text-embedding-3-small)
+
+The original class-server copy runs on the University of Rochester network (embeddings: BAAI/bge-large-en-v1.5).
 
 ## Public demo (Streamlit Community Cloud)
 The public copy uses hosted OpenAI models, so it runs anywhere with no local model download.
