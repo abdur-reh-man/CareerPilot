@@ -244,7 +244,24 @@ textarea{ border-radius:14px !important; font-size:.92rem !important; line-heigh
   .st-key-topbar .stButton>button p{ font-size:.76rem; overflow:visible !important; text-overflow:clip !important; }
   .brand span.wm{ display:none; }
 }
-.st-key-topbar .stButton>button p{ overflow:visible !important; text-overflow:clip !important; }
+.st-key-topbar .stButton>button p, .st-key-topbar .stButton [data-testid="stMarkdownContainer"]{ overflow:visible !important; text-overflow:clip !important; }
+/* phones and small tablets: the logo column no longer hogs half the bar, so the menu labels fit in full */
+@media (max-width:900px){
+  .st-key-topbar [data-testid="stHorizontalBlock"]{ gap:2px; overflow-x:auto; padding-block:5px; scrollbar-width:none; }
+  .st-key-topbar [data-testid="stHorizontalBlock"]::-webkit-scrollbar{ display:none; }
+  .st-key-topbar [data-testid="stColumn"]{ flex:0 0 auto !important; width:auto !important; min-width:0 !important; }
+  .st-key-topbar [data-testid="stColumn"]:first-child{ flex:1 0 auto !important; }
+  .st-key-topbar [data-testid="stElementContainer"], .st-key-topbar .stButton{ width:auto !important; }
+  .st-key-topbar .stButton>button{ width:auto !important; min-height:0; padding:.36rem .55rem; }
+  .st-key-topbar .stButton>button p{ font-size:.8rem; }
+}
+@media (max-width:380px){
+  .st-key-topbar .stButton>button{ padding:.34rem .4rem !important; }
+  .st-key-topbar .stButton>button p{ font-size:.72rem; }
+  .brand svg{ width:26px; height:26px; }
+}
+/* leave room above Streamlit's own "Hosted with Streamlit" badge so the footer isn't covered */
+@media (max-width:640px){ .block-container{ padding-bottom:88px !important; } }
 </style>
 """, unsafe_allow_html=True)
 
@@ -401,7 +418,7 @@ def page_match():
     st.markdown(f"""
 <div class="hero">
   <h1>Know your <span class="grad">fit.</span></h1>
-  <p class="lead">Match your resume to any job. Apply with confidence — or learn exactly what’s missing.</p>
+  <p class="lead">Match your resume to any job. Apply with confidence, or learn exactly what’s missing.</p>
   <div class="by">Designed &amp; built by <b>{AUTHOR}</b></div>
 </div>
 <div class="tiles">
