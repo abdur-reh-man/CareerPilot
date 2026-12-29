@@ -1,0 +1,20 @@
+Senior Machine Learning Engineer - Helix Cloud Systems (Remote, US)
+
+We are looking for a Senior Machine Learning Engineer to design, train and deploy large-scale models in production.
+
+Responsibilities
+- Own the end-to-end ML lifecycle: data pipelines, distributed training, model serving and monitoring.
+- Build low-latency inference services on Kubernetes.
+- Optimize deep learning models in PyTorch for GPU and multi-node training.
+- Mentor junior engineers and lead design reviews.
+
+Requirements
+- 6+ years of professional experience as a machine learning or software engineer.
+- Expert in PyTorch and distributed training.
+- Production experience with Kubernetes, Docker and AWS or GCP.
+- Strong software engineering skills in Python and either Go or C++.
+- Experience with MLOps tools such as MLflow, Kubeflow or Airflow.
+
+Nice to have
+- Publications in top ML conferences.
+- Experience fine-tuning large language models.

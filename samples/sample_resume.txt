@@ -1,0 +1,37 @@
+JORDAN LEE
+Rochester, NY | jordan.lee@example.com | (585) 555-0142 | linkedin.com/in/jordanlee-demo
+
+EDUCATION
+University of Rochester, Simon Business School - Rochester, NY
+Master of Science in Business Analytics, expected May 2027
+Relevant courses: Agentic AI Applications (CIS438), AI & Deep Learning (CIS433), Machine Learning for Business Analytics (CIS432), Introduction to Python Programming (GBA465)
+
+University of Lahore - Lahore, Pakistan
+Bachelor of Business Administration, Finance, 2024. GPA 3.6/4.0
+
+SKILLS
+Programming: Python (pandas, scikit-learn, Plotly), SQL, basic R
+AI: LangChain, LangGraph, retrieval-augmented generation (RAG), Streamlit
+Analytics: Excel (pivot tables, VLOOKUP), Tableau, A/B test analysis, regression
+Tools: Git, Jupyter, VS Code
+
+PROJECTS
+Weblog Observatory (CIS438) - Fall 2026
+- Built a Streamlit dashboard analyzing 202,000 web-server log requests: traffic trends, visitor map, browser mix, and security threats.
+- Added an AI agent (LangChain + local Llama 3.1) with 6 data tools that answers questions about the traffic in plain English.
+- Deployed the app on a university Linux server with an automatic restart watchdog.
+
+Customer Churn Prediction (CIS432) - Fall 2026
+- Trained logistic regression and random forest models on 7,000 telecom customers; random forest reached 0.84 AUC.
+- Presented the top 5 churn drivers to a class panel with recommendations for retention offers.
+
+EXPERIENCE
+Finance Intern - Meezan Bank, Lahore, Pakistan - Jun 2023 to Aug 2023
+- Reconciled monthly branch transactions in Excel and flagged 40+ discrepancies for review.
+- Built an Excel dashboard tracking loan applications by branch, used weekly by the regional manager.
+
+Teaching Assistant - University of Lahore - Jan 2024 to May 2024
+- Held weekly office hours for 60 students in Introduction to Statistics and graded assignments.
+
+ACTIVITIES
+Member, Simon Data Analytics Club. Volunteer tutor for high-school math.

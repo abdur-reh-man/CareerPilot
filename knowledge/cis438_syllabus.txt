@@ -1,0 +1,135 @@
+Course Description
+This course introduces the basics of web-based agentic AI applications, with three main objectives. The primary objective is to introduce the design and implementation of agentic AI applications. The second objective is to pave the way for subsequent courses so that students can use what they learn in this course to integrate what they learn in other courses through a web-based user interface. The third objective is to prepare students for the job market by equipping them with a portfolio of projects illustrated as a web-based application.
+Learning Objectives
+The course emphasizes experiential learning and contains many hands-on projects. Specific learning objectives include
+Understand the fundamentals of web technology and web frameworks
+Understand the fundamentals of LLM, with a focus on inference
+Learn model inference, using both open-weight models and proprietary models
+Learn the techniques and applications of Retrieval Augmented Generation (RAG)
+Learn AI orchestration, with a focus on LangChain and LangGraph
+Learn the basics of agentic AI
+Learn AI reasoning and tool use
+Learn commonly used agentic design patterns
+Learn Model Context Protocol (MCP)
+Relation with other Courses at Simon Business School
+This course is related to CIS432 Machine Learning for Business Analytics, CIS433 AI & Deep Learning, CIS 434 Social Media and Text Analytics, GBA478 Introduction to AI & Business, and GBA479 Generative AI and Business Application. Students are expected to be familiar with Python, for example, by taking GBA465 Introduction to Python Programming.
+Recommended References
+There is no textbook. But if you really need some references, here are two relatively recent ones, although they are both somewhat outdated by now.
+Learning LangChain, by Mayo Oshin and Nuno Campos, 1st Edition, 2025
+AI Agents and Applications, by Roberto Infante, 1st Edition, 2026
+Hardware and Software
+While subscription to OpenAI or Claude is not strictly required, it is highly recommended, especially if you need to vibe code your projects. A subscription to ChatGPT Plus ($20/month) should be sufficient for this course. I also suggest you create an API key for LLM inference, for example, at OpenAI. Please not that you need to purchase API credit separately (i.e., in addition to your monthly subscription) to make API calls. A $5 credit should be sufficient. Since API credit expire in 12 months, there is no need to purchase more than the minimum (i.e., $5) for the purpose of taking this course. Although not required, you will benefit more if you have access to a laptop or workstation equipped with a decent GPU (e.g., RTX4090).
+Grading
+Your grade is based on projects, quizzes, as well as class participation.
+Component	Weight	Notes
+Quizzes	10%	Quizzes are closed-book and are based only on my slides. I usually decide whether to give a quiz at the beginning of each class.
+Weblog Observatory App	10%	Individual-based. Online by Nov 17 at 1 PM.
+Travel Agent App	10%	Individual-based. Online by Dec 4 at 1 PM.
+Capstone App	50%	Individual-based, Online by Dec 8 at 1 PM. In-person presentation on Dec 8 or Dec 10
+Attendance	16%	Your attendance score will not be affected unless you miss 8 or more classes. Beyond the exemption of 7 absences, each additional absence will reduce your attendance score by 2 points.
+Participation & Professionalism	4%	The default score for Participation & Professionalism is 3. You can get a higher score if I am particularly impressed by the frequency and quality of your participation throughout the course. Although uncommon, it's also possible to get a lower score because of unprofessional behavior.
+Schedule
+Session	Topic	Learning Objectives	Experiential Learning
+Oct 27
+T
+Web Technology	
+Client-server architecture
+Backend vs. Front-end
+Web programming: Javascript vs Python
+Streamlit
+HTML, Markdown
+Python virtual environment
+In-Class Exercise: Rochester Crime Data
+In-Class Exercise: Text Analytics
+Oct 29
+TH
+Machine Learning App	
+Classical Machine Learning
+Deep Learning
+In-Class Exercise: Penguins
+In-Class Exercise: Dog vs Cat
+Nov 3
+T
+Vibe Coding	
+TCP/IP Model
+DNS
+HTTP vs HTTPS
+Certificates
+CSS
+NodeJS/Express
+In-Class Exercise: Grader
+In-Class Exercise: Launch an App on SimonBB.com
+Nov 5
+TH
+AI Orchestrators	
+Foundation Models
+LangChain
+Memory
+Inference Engine: LM Studio, Ollama
+Huggingface: hf download Qwen/Qwen3-0.6B-GGUF Qwen3-0.6B-Q8_0.gguf --local-dir Qwen3-0.6B-GGUF
+Nov 10
+T
+Retrieval Augmented Generation (RAG)	
+Chunking
+Embedding
+Vector Store
+Retriever
+In-Class Exercise: Virtual RA
+Weblog Data
+Nov 17
+T
+Advanced RAG	
+Query Transformation
+Two-layer Chunk Structure
+Hypothetical Question
+In-Class Exercise: Coursebot
+Weblog Observatory App online by 1 PM
+Nov 19
+TH
+LangGraph	
+Workflow
+State, Node, Edge
+Conditional Edge
+Loop
+Nov 24
+T
+Agent	
+ReACT
+Tools
+Dec 1
+T
+Agentic Design Patterns (I)	
+Router
+Guardrails
+In-Class Exercise: Travel Agent
+Dec 3
+TH
+Agentic Design Patterns (II)	
+Subgraph
+Supervisor
+Reflection
+LangSmith
+In-Class Exercise: Coursebot with Tools
+Dec 4
+F
+Model Contex Protocol (MCP)	
+Building MCP Server
+Consuming MCP Server
+Travel Agent App online by 1 PM
+Dec 8
+T
+In-Person Presentation of Capstone Project
+Dec 10 (1:40 - 4:40)
+TH
+In-Person Presentation of Capstone Project		
+Need help?
+Teaching Assistants
+
+Jiawei Wang: jwang287@Simon.rochester.edu
+TA Office Hours: Friday: 1 -- 2 PM, at CSH 3-327 (aka Fishbowl), southeast end of the hallway with glass doors.
+
+Faculty Office Hours: Wednesday, 12 -- 1 PM, at CSH 3-310
+
+Email: huaxia.rui@simon.rochester.edu
+
+Phone: 585-275-4278

@@ -1,0 +1,11 @@
+.venv/
+.env
+chroma_db/
+__pycache__/
+*.log
+settings.env
+data/*.csv
+
+.streamlit/secrets.toml
+data/
+.DS_Store
